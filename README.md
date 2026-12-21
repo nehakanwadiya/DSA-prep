@@ -58,6 +58,7 @@ Building projects at the intersection of full-stack and AI.
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/nehakanwadiya/DSA-prep/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/nehakanwadiya/DSA-prep/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/nehakanwadiya/DSA-prep/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/nehakanwadiya/DSA-prep/tree/master/0042-trapping-rain-water) |
@@ -81,6 +82,7 @@ Building projects at the intersection of full-stack and AI.
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/nehakanwadiya/DSA-prep/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/nehakanwadiya/DSA-prep/tree/master/0042-trapping-rain-water) |
 ## Tree
 |  |
@@ -224,6 +226,7 @@ Building projects at the intersection of full-stack and AI.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/nehakanwadiya/DSA-prep/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/nehakanwadiya/DSA-prep/tree/master/0047-permutations-ii) |
 ## Matrix
 |  |
